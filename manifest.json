@@ -1,0 +1,27 @@
+{
+  "name": "İlk Sesim — Alternatif Destekleyici İletişim Sistemi",
+  "short_name": "İlk Sesim",
+  "description": "Türkçe Alternatif ve Destekleyici İletişim (ADİ) uygulaması",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#FFF7F3",
+  "theme_color": "#3D2B7A",
+  "orientation": "portrait-primary",
+  "lang": "tr",
+  "categories": ["education", "medical", "utilities"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
